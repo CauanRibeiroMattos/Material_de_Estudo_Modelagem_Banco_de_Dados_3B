@@ -1,4 +1,7 @@
 # Material_de_Estudo_Modelagem_Banco_de_Dados_3B
+
+Acessem o site: https://onecompiler.com/mysql
+
 Script de Exemplo de Criação, Inserção e Consulta da Tabela:
 
 
